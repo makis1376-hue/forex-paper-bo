@@ -1,0 +1,26 @@
+{
+ "version": 1,
+ "epoch": "2026-12-18-fx-rsi2",
+ "started_at": "2026-12-18T12:04:42Z",
+ "start_balance": 100.0,
+ "balance": 100.0,
+ "positions": [],
+ "closed": [],
+ "log": [],
+ "equity_history": [
+  [
+   "2026-12-18T12:04:42Z",
+   100.0
+  ]
+ ],
+ "last": {
+  "EURUSD": "2026-12-18",
+  "GBPUSD": "2026-12-18",
+  "USDJPY": "2026-12-18",
+  "USDCHF": "2026-12-18",
+  "AUDUSD": "2026-12-18",
+  "USDCAD": "2026-12-18"
+ },
+ "next_id": 1,
+ "last_run": "2026-12-18T12:04:42Z"
+}

@@ -1,0 +1,84 @@
+{
+ "generated": "2026-12-18 18:16 UTC",
+ "from": "2024-03-04",
+ "to": "2026-12-18",
+ "split": "2025-11-05",
+ "runs": {
+  "1pip|A|εντός": {
+   "trades": 1562,
+   "win_pct": 45.5,
+   "pf": 0.9,
+   "total_pct": -14.77,
+   "max_dd_pct": 16.84,
+   "worst_pct": -1.01,
+   "trades_per_month": 77.7,
+   "random_pf_95": 0.93
+  },
+  "1pip|A|εκτός": {
+   "trades": 1030,
+   "win_pct": 48.3,
+   "pf": 0.98,
+   "total_pct": -1.46,
+   "max_dd_pct": 9.96,
+   "worst_pct": -0.9,
+   "trades_per_month": 76.8,
+   "random_pf_95": 0.95
+  },
+  "1pip|B|εντός": {
+   "trades": 1562,
+   "win_pct": 48.7,
+   "pf": 0.88,
+   "total_pct": -16.98,
+   "max_dd_pct": 18.7,
+   "worst_pct": -1.01,
+   "trades_per_month": 77.7,
+   "random_pf_95": 0.92
+  },
+  "1pip|B|εκτός": {
+   "trades": 1030,
+   "win_pct": 50.8,
+   "pf": 0.94,
+   "total_pct": -4.96,
+   "max_dd_pct": 9.27,
+   "worst_pct": -0.9,
+   "trades_per_month": 76.8,
+   "random_pf_95": 0.92
+  },
+  "2pip|A|εντός": {
+   "trades": 1562,
+   "win_pct": 42.7,
+   "pf": 0.76,
+   "total_pct": -33.52,
+   "max_dd_pct": 34.81,
+   "worst_pct": -1.02,
+   "trades_per_month": 77.7
+  },
+  "2pip|A|εκτός": {
+   "trades": 1030,
+   "win_pct": 44.7,
+   "pf": 0.81,
+   "total_pct": -16.15,
+   "max_dd_pct": 18.13,
+   "worst_pct": -0.92,
+   "trades_per_month": 76.8
+  },
+  "2pip|B|εντός": {
+   "trades": 1562,
+   "win_pct": 46.3,
+   "pf": 0.73,
+   "total_pct": -35.25,
+   "max_dd_pct": 36.27,
+   "worst_pct": -1.02,
+   "trades_per_month": 77.7
+  },
+  "2pip|B|εκτός": {
+   "trades": 1030,
+   "win_pct": 47.8,
+   "pf": 0.76,
+   "total_pct": -19.13,
+   "max_dd_pct": 21.06,
+   "worst_pct": -0.92,
+   "trades_per_month": 76.8
+  }
+ }
+}

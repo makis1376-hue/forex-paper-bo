@@ -16,11 +16,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: python backtest/fx_rsi2.py
+      - run: python backtest/fx_trend.py
       - name: Αποθήκευση αποτελέσματος
         run: |
           git config user.name "forex-bot"
           git config user.email "forex-bot@users.noreply.github.com"
-          git add docs/backtest_rsi2.json
-          git commit -m "Αποτέλεσμα backtest RSI(2) forex" || echo "τίποτα νέο"
+          git add docs/backtest_rsi2.json docs/backtest_trend.json
+          git commit -m "Αποτέλεσμα backtest forex" || echo "τίποτα νέο"
           git pull --rebase origin main
           git push origin HEAD:main

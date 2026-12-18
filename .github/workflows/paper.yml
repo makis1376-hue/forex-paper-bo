@@ -1,0 +1,33 @@
+name: paper
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */4 * * *"
+  push:
+    paths:
+      - 'bot/**'
+      - '.github/workflows/paper.yml'
+permissions:
+  contents: write
+concurrency:
+  group: paper
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - run: python -m pytest -q tests
+      - run: python bot/fx_rsi2.py
+      - name: Αποθήκευση κατάστασης
+        run: |
+          git config user.name "forex-bot"
+          git config user.email "forex-bot@users.noreply.github.com"
+          git add docs/lab
+          git commit -m "paper: κατάσταση fx_rsi2" || echo "τίποτα νέο"
+          git pull --rebase origin main
+          git push origin HEAD:main

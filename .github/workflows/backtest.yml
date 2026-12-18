@@ -1,6 +1,10 @@
 name: backtest
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'backtest/**'
+      - '.github/workflows/backtest.yml'
 permissions:
   contents: write
 jobs:
